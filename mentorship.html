@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mentorship | Progress Elijah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@400;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .program-card {
+            background: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 40px;
+            transition: var(--transition);
+        }
+
+        .program-card:hover {
+            border-color: var(--accent-color);
+            transform: translateY(-5px);
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .testimonial-card {
+            background: rgba(255, 255, 255, 0.03);
+            padding: 30px;
+            border-radius: 15px;
+            position: relative;
+        }
+
+        .testimonial-card::before {
+            content: '"';
+            font-family: serif;
+            font-size: 4rem;
+            color: var(--accent-color);
+            opacity: 0.3;
+            position: absolute;
+            top: 10px;
+            left: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">PROGRESS ELIJAH</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="mentorship.html" class="active">Mentorship</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <a href="contact.html" class="btn btn-primary" style="padding: 8px 20px; font-size: 0.8rem;">Hire Me</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="section-padding"
+        style="padding-top: 120px; background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('images/service-mentorship.png') no-repeat center center/cover;">
+        <div class="container text-center">
+            <h1 class="fade-up" style="font-size: 3.5rem;">Grow Your Creative Career</h1>
+            <p class="fade-up"
+                style="max-width: 700px; margin: 20px auto 30px; font-size: 1.2rem; color: rgba(255,255,255,0.9);">I
+                help content creators, filmmakers, and digital storytellers unlock clarity and transform their skills
+                into real income.</p>
+            <a href="#programs" class="btn btn-primary fade-up">View Programs</a>
+        </div>
+    </section>
+
+    <section class="section-padding" id="programs">
+        <div class="container">
+            <h2 class="text-center" style="margin-bottom: 50px;">Mentorship Programs</h2>
+            <div class="services-grid">
+                <div class="program-card fade-up">
+                    <h3 style="color: var(--accent-color); margin-bottom: 15px;">Beginner Creator Start-Up</h3>
+                    <p style="margin-bottom: 20px; color: #ccc;">Perfect for those just starting out. Learn the basics
+                        of storytelling, camera settings, and editing.</p>
+                    <ul class="service-list">
+                        <li>Camera basics</li>
+                        <li>Editing 101</li>
+                        <li>Finding your niche</li>
+                    </ul>
+                    <a href="#" class="btn btn-secondary" style="width: 100%; text-align: center;">Enroll Now</a>
+                </div>
+
+                <div class="program-card fade-up">
+                    <h3 style="color: var(--accent-color); margin-bottom: 15px;">Smartphone Filmmaking</h3>
+                    <p style="margin-bottom: 20px; color: #ccc;">Master the art of creating cinematic visuals using just
+                        your phone. No expensive gear needed.</p>
+                    <ul class="service-list">
+                        <li>Mobile cinematography</li>
+                        <li>Lighting hacks</li>
+                        <li>Mobile editing apps</li>
+                    </ul>
+                    <a href="#" class="btn btn-secondary" style="width: 100%; text-align: center;">Enroll Now</a>
+                </div>
+
+                <div class="program-card fade-up">
+                    <h3 style="color: var(--accent-color); margin-bottom: 15px;">1-on-1 Private Coaching</h3>
+                    <p style="margin-bottom: 20px; color: #ccc;">Personalized guidance tailored to your specific goals
+                        and career path.</p>
+                    <ul class="service-list">
+                        <li>Portfolio review</li>
+                        <li>Business strategy</li>
+                        <li>Direct feedback</li>
+                    </ul>
+                    <a href="#" class="btn btn-secondary" style="width: 100%; text-align: center;">Apply Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" style="background: #0f0f0f;">
+        <div class="container">
+            <div style="display: flex; gap: 50px; align-items: center; flex-wrap: wrap;">
+                <div style="flex: 1;">
+                    <h2 style="margin-bottom: 20px;">Why Mentorship?</h2>
+                    <ul class="service-list">
+                        <li><strong>Real Experience:</strong> Learn from someone who is actively working in the
+                            industry.</li>
+                        <li><strong>Practical Strategies:</strong> No fluff, just actionable steps you can implement
+                            today.</li>
+                        <li><strong>Accountability:</strong> Stay on track with regular check-ins and assignments.</li>
+                        <li><strong>Results Guaranteed:</strong> Proven methods that have helped hundreds of students.
+                        </li>
+                    </ul>
+                </div>
+                <div style="flex: 1;">
+                    <img src="images/profile-portrait.png" alt="Mentorship" style="border-radius: 20px; width: 100%;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <h2 class="text-center">Student Success Stories</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card fade-up">
+                    <p style="font-style: italic; margin-bottom: 20px;">"Progress changed the way I see filmmaking. His
+                        smartphone course helped me land my first client within 2 weeks!"</p>
+                    <div style="display: flex; align-items: center; gap: 15px;">
+                        <div style="width: 50px; height: 50px; background: #333; border-radius: 50%;"></div>
+                        <div>
+                            <h4 style="font-size: 1rem;">David O.</h4>
+                            <span style="font-size: 0.8rem; color: #888;">Content Creator</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card fade-up">
+                    <p style="font-style: italic; margin-bottom: 20px;">"The 1-on-1 coaching was invaluable. He helped
+                        me structure my business and price my services correctly."</p>
+                    <div style="display: flex; align-items: center; gap: 15px;">
+                        <div style="width: 50px; height: 50px; background: #333; border-radius: 50%;"></div>
+                        <div>
+                            <h4 style="font-size: 1rem;">Sarah K.</h4>
+                            <span style="font-size: 0.8rem; color: #888;">Videographer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card fade-up">
+                    <p style="font-style: italic; margin-bottom: 20px;">"I was struggling to grow on TikTok, but his
+                        strategy session gave me clarity. I'm now at 50k followers!"</p>
+                    <div style="display: flex; align-items: center; gap: 15px;">
+                        <div style="width: 50px; height: 50px; background: #333; border-radius: 50%;"></div>
+                        <div>
+                            <h4 style="font-size: 1rem;">Emmanuel J.</h4>
+                            <span style="font-size: 0.8rem; color: #888;">Influencer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h3>PROGRESS ELIJAH</h3>
+                    <p style="margin-top: 10px; color: rgba(255,255,255,0.6);">Telling stories that move people.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul style="margin-top: 10px; color: rgba(255,255,255,0.6);">
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="mentorship.html">Mentorship</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Connect</h4>
+                    <ul style="margin-top: 10px; color: rgba(255,255,255,0.6);">
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">TikTok</a></li>
+                        <li><a href="#">YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2025 Progress Elijah. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

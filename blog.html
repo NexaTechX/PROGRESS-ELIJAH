@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Progress Elijah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@400;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .blog-card {
+            background: var(--card-bg);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+
+        .blog-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .blog-img {
+            height: 200px;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .blog-content {
+            padding: 25px;
+        }
+
+        .blog-category {
+            font-size: 0.8rem;
+            color: var(--accent-color);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+            display: inline-block;
+        }
+
+        .blog-title {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            line-height: 1.4;
+        }
+
+        .blog-meta {
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.5);
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">PROGRESS ELIJAH</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="mentorship.html">Mentorship</a></li>
+                    <li><a href="blog.html" class="active">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <a href="contact.html" class="btn btn-primary" style="padding: 8px 20px; font-size: 0.8rem;">Hire Me</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="section-padding"
+        style="padding-top: 120px; background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('images/blog-header.png') no-repeat center center/cover;">
+        <div class="container text-center">
+            <h1 class="fade-up">Insights & Strategies</h1>
+            <p class="fade-up" style="max-width: 600px; margin: 20px auto 0; color: rgba(255,255,255,0.8);">Tips on
+                filmmaking, content creation, and building a creative career.</p>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="blog-grid">
+                <!-- Blog Post 1 -->
+                <article class="blog-card fade-up">
+                    <img src="images/service-content.png" alt="Blog 1" class="blog-img">
+                    <div class="blog-content">
+                        <span class="blog-category">Filmmaking</span>
+                        <h2 class="blog-title"><a href="#">5 Smartphone Filmmaking Hacks You Need to Know</a></h2>
+                        <p style="color: #ccc; font-size: 0.9rem;">Discover how to get cinematic shots using only your
+                            phone with these simple tricks.</p>
+                        <div class="blog-meta">
+                            <span>Dec 3, 2025</span>
+                            <span>5 min read</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog Post 2 -->
+                <article class="blog-card fade-up">
+                    <img src="images/service-mentorship.png" alt="Blog 2" class="blog-img">
+                    <div class="blog-content">
+                        <span class="blog-category">Career</span>
+                        <h2 class="blog-title"><a href="#">How to Land Your First High-Paying Client</a></h2>
+                        <p style="color: #ccc; font-size: 0.9rem;">Stop undercharging. Learn the strategies to pitch
+                            your services to premium brands.</p>
+                        <div class="blog-meta">
+                            <span>Nov 28, 2025</span>
+                            <span>7 min read</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog Post 3 -->
+                <article class="blog-card fade-up">
+                    <img src="images/service-videography.png" alt="Blog 3" class="blog-img">
+                    <div class="blog-content">
+                        <span class="blog-category">TikTok Strategy</span>
+                        <h2 class="blog-title"><a href="#">The Secret to Viral Content in 2025</a></h2>
+                        <p style="color: #ccc; font-size: 0.9rem;">It's not just about trends. It's about storytelling.
+                            Here's how to hook your audience.</p>
+                        <div class="blog-meta">
+                            <span>Nov 15, 2025</span>
+                            <span>4 min read</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h3>PROGRESS ELIJAH</h3>
+                    <p style="margin-top: 10px; color: rgba(255,255,255,0.6);">Telling stories that move people.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul style="margin-top: 10px; color: rgba(255,255,255,0.6);">
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="mentorship.html">Mentorship</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Connect</h4>
+                    <ul style="margin-top: 10px; color: rgba(255,255,255,0.6);">
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">TikTok</a></li>
+                        <li><a href="#">YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2025 Progress Elijah. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

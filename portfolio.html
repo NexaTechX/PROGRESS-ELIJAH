@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Progress Elijah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@400;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .filter-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+        }
+
+        .filter-btn {
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: #fff;
+            padding: 8px 20px;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--accent-color);
+            color: #000;
+            border-color: var(--accent-color);
+        }
+
+        .highlight-section {
+            background: linear-gradient(to right, #000, rgba(0, 0, 0, 0.6)), url('images/portfolio-film.png') no-repeat center center/cover;
+            height: 500px;
+            display: flex;
+            align-items: center;
+            border-radius: 20px;
+            margin-bottom: 80px;
+            position: relative;
+            overflow: hidden;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">PROGRESS ELIJAH</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                    <li><a href="mentorship.html">Mentorship</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <a href="contact.html" class="btn btn-primary" style="padding: 8px 20px; font-size: 0.8rem;">Hire Me</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="section-padding" style="padding-top: 120px;">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: 50px;">
+                <h1 class="fade-up">A Collection of My Best Work</h1>
+                <p class="fade-up" style="max-width: 600px; margin: 20px auto 0; color: rgba(255,255,255,0.7);">From
+                    cinematic short films to viral social media content, explore the stories I've told.</p>
+            </div>
+
+            <!-- Highlight Section -->
+            <div class="highlight-section fade-up">
+                <div style="padding: 50px; max-width: 600px; position: relative; z-index: 2;">
+                    <span
+                        style="color: var(--accent-color); font-weight: 700; letter-spacing: 2px; text-transform: uppercase;">Featured
+                        Short Film</span>
+                    <h2 style="font-size: 3rem; margin: 10px 0 20px;">Silent Storm</h2>
+                    <p style="margin-bottom: 30px; font-size: 1.1rem; color: rgba(255,255,255,0.9);">A gripping tale of
+                        resilience and hope in the heart of Lagos. Winner of Best Cinematography at the 2024 Indie Lens
+                        Festival.</p>
+                    <a href="#" class="btn btn-primary">Watch Now</a>
+                </div>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="filter-buttons fade-up">
+                <button class="filter-btn active">All</button>
+                <button class="filter-btn">Short Videos</button>
+                <button class="filter-btn">Real Estate</button>
+                <button class="filter-btn">Commercials</button>
+                <button class="filter-btn">Films</button>
+                <button class="filter-btn">Photography</button>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="portfolio-grid">
+                <!-- Item 1 -->
+                <div class="portfolio-item fade-up">
+                    <img src="images/portfolio-realestate.png" alt="Luxury Villa">
+                    <div class="portfolio-overlay">
+                        <h3>Luxury Villa Tour</h3>
+                        <p>Real Estate</p>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="portfolio-item fade-up">
+                    <img src="images/portfolio-commercial.png" alt="Perfume Ad">
+                    <div class="portfolio-overlay">
+                        <h3>Essence Perfume</h3>
+                        <p>Commercial</p>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="portfolio-item fade-up">
+                    <img src="images/portfolio-film.png" alt="Short Film">
+                    <div class="portfolio-overlay">
+                        <h3>Urban Echoes</h3>
+                        <p>Short Film</p>
+                    </div>
+                </div>
+                <!-- Item 4 -->
+                <div class="portfolio-item fade-up">
+                    <img src="images/service-content.png" alt="Social Media">
+                    <div class="portfolio-overlay">
+                        <h3>Viral TikTok Series</h3>
+                        <p>Content Creation</p>
+                    </div>
+                </div>
+                <!-- Item 5 -->
+                <div class="portfolio-item fade-up">
+                    <img src="images/portfolio-realestate.png" alt="Apartment Showcase">
+                    <div class="portfolio-overlay">
+                        <h3>Modern Apartment</h3>
+                        <p>Real Estate</p>
+                    </div>
+                </div>
+                <!-- Item 6 -->
+                <div class="portfolio-item fade-up">
+                    <img src="images/portfolio-commercial.png" alt="Tech Product">
+                    <div class="portfolio-overlay">
+                        <h3>NextGen Tech</h3>
+                        <p>Commercial</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h3>PROGRESS ELIJAH</h3>
+                    <p style="margin-top: 10px; color: rgba(255,255,255,0.6);">Telling stories that move people.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul style="margin-top: 10px; color: rgba(255,255,255,0.6);">
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="mentorship.html">Mentorship</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Connect</h4>
+                    <ul style="margin-top: 10px; color: rgba(255,255,255,0.6);">
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">TikTok</a></li>
+                        <li><a href="#">YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2025 Progress Elijah. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
